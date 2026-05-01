@@ -1,16 +1,37 @@
-# React + Vite
+# ハーフマラソンクエスト — 初マラソンを完走せよ
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**QQ #002 — Quest Queries Series**
 
-Currently, two official plugins are available:
+> 前日準備からゴール後ケアまで、H1〜H26の分岐イベントでマラソンの成功と失敗を体験する初心者向けゲーム型学習アプリ
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## コンセプト
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+初めてのハーフマラソン挑戦。前日夜から完走後のケアまで、26のチェックポイントで「正解不正解ではなく気づき」を重視した分岐型ゲームアプリです。
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 特徴
+
+- **H1〜H26** の分岐イベント（前日夜〜ゴール後ケア）
+- 各選択の結果と教育コンテンツを組み合わせた3層構造
+- 体力（脚・胃腸・集中力・モチベーション）を管理しながら進む
+
+---
+
+## 技術スタック
+
+- React + Vite
+- GitHub Pages でホスティング
+
+---
+
+## セットアップ
+
+```bash
+npm install
+npm run dev
+```
+
+*QuestQueries #002 — Quest Queries Series*
